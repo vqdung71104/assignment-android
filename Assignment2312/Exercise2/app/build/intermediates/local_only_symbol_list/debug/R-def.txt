@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_back
+drawable ic_file
+drawable ic_folder
+drawable ic_image
+drawable ic_launcher_foreground
+drawable ic_text
+id contentTextView
+id currentPathTextView
+id emptyTextView
+id fileNameTextView
+id iconImageView
+id imageView
+id infoTextView
+id menu_create_file
+id menu_create_folder
+id nameTextView
+id recyclerView
+layout activity_image_viewer
+layout activity_main
+layout activity_text_viewer
+layout item_file
+menu main_menu
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style AppTheme

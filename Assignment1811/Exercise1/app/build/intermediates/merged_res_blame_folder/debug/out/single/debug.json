@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-xhdpi_ic_launcher_foreground.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-xhdpi/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-xxxhdpi_ic_launcher_foreground.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-xxxhdpi/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/menu_main_menu.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/layout_fragment_add_student.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/layout/fragment_add_student.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/navigation_nav_graph.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/layout_item_student.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-mdpi_ic_launcher_foreground.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-mdpi/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-hdpi_ic_launcher_foreground.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-hdpi/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/layout_fragment_student_list.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/layout/fragment_student_list.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/layout_activity_main.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/mipmap-xxhdpi_ic_launcher_foreground.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/mipmap-xxhdpi/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.studentmanager.app-merged_res-51:/layout_fragment_update_student.xml.flat",
+        "source": "com.example.studentmanager.app-main-53:/layout/fragment_update_student.xml"
+    }
+]

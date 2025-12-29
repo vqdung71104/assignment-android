@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <item
+        android:id="@+id/menu_create_folder"
+        android:title="tao thu muc"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/menu_create_file"
+        android:title="tao file van ban"
+        app:showAsAction="never" />
+    
+</menu>
